@@ -1,0 +1,1421 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Porfolio de Marcos Barcenilla</title>
+<meta name="claude:search" content="Porfolio de proyectos de automatización y robótica industrial. Incluye programas de PLC, vídeo de una estación de taladrado, esquemas eléctricos y montajes.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<style>
+/* una columna; destacados a dos; resto en rejilla */
+:root{--bg:#f3f5f6;--panel:#fff;--fg:#17222b;--mut:#566570;--line:#d3dbe0;--acc:#0b63b6;--wire:#b3261e}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#10171d;--panel:#18222b;--fg:#e8eef2;--mut:#9fb0bc;--line:#2c3a45;--acc:#63b0f4;--wire:#ff7a70;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#10171d;--panel:#18222b;--fg:#e8eef2;--mut:#9fb0bc;--line:#2c3a45;--acc:#63b0f4;--wire:#ff7a70;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:17px/1.6 Barlow,system-ui,sans-serif}
+.w{max-width:1040px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.6rem,8vw,4.6rem)}h2{font-size:2.1rem;border-bottom:2px solid var(--fg);padding-bottom:8px;margin:40px 0 20px}h3{font-size:1.45rem}
+header{border-top:4px solid var(--wire);border-bottom:4px solid var(--acc);padding-block:28px}
+.sub{font-size:1.2rem;color:var(--mut);margin:8px 0}nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px}a{color:var(--acc)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:24px;align-items:start}.two>*{min-width:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);padding:18px;min-width:0;display:flex;flex-direction:column}.card p{margin:8px 0}
+.tags{font:0.8rem "IBM Plex Mono",monospace;color:var(--mut)}
+.figs{display:flex;gap:8px;margin-top:auto}.fig{flex:1;min-width:0;background:none;border:0;padding:0;cursor:zoom-in;color:var(--mut);font:0.8rem Barlow,sans-serif}
+.fig img{display:block;width:100%;height:110px;object-fit:contain;background:#fff;border:1px solid var(--line)}
+video{width:100%;max-height:640px;background:#000}
+pre{background:var(--panel);border:1px solid var(--line);padding:14px;overflow-x:auto;font:0.8rem/1.6 "IBM Plex Mono",monospace}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;max-width:300px}
+.grid i{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font:600 1rem "Barlow Condensed",sans-serif;font-style:normal}
+.P{background:#c3cbd1;color:#111}.N{background:#222a31;color:#fff;border:1px solid #8a959d}.O{background:#e8741c;color:#111}
+li{margin:4px 0}ul{padding-left:20px}.copy{font:inherit;font-size:.85rem;margin-left:10px;background:var(--panel);color:var(--fg);border:1px solid var(--line);cursor:pointer}
+dialog{border:0;padding:8px;background:#fff;max-width:96vw;max-height:92vh;cursor:zoom-out}dialog img{display:block;max-width:92vw;max-height:86vh}dialog::backdrop{background:#000c}
+.prog{max-height:70vh;overflow:auto;tab-size:4}
+:focus-visible{outline:3px solid var(--acc)}
+</style>
+<div class="w">
+<header><h1>Marcos Barcenilla Encabo</h1>
+<p class="sub">Estudiante de Grado Superior en Automatización y Robótica Industrial · IES Julio Verne (Griñón)</p>
+<h2 style="margin:20px 0 10px">SOBRE MÍ</h2>
+<p>Soy Marcos Barcenilla, estudiante de Grado Superior en Automatización y Robótica Industrial. Me considero una persona curiosa, responsable y comprometida, con un gran interés por comprender el funcionamiento de los sistemas industriales y descubrir nuevas formas de mejorarlos.</p>
+<p>A lo largo de mi formación he podido desarrollar conocimientos prácticos en programación de autómatas, automatización de procesos y sistemas electromecánicos. Disfruto especialmente llevando los conocimientos teóricos a la práctica, afrontando nuevos retos y buscando soluciones a los problemas que surgen.</p>
+<p>Este portfolio recoge algunos de los proyectos y prácticas que he realizado durante mi formación, así como mi evolución y motivación por seguir aprendiendo y creciendo dentro del sector industrial.</p>
+<nav><a href="#destacados">Proyectos destacados</a><a href="#cableado">Montajes</a><a href="#plc">Ladder</a><a href="#contacto">Contacto</a></nav></header>
+
+<h2>Competencias</h2>
+<div class="cards"><div><h3>Programación de autómatas programables (PLC)</h3><ul><li>Manejo de Siemens TIA Portal V14 y V21.</li><li>Trabajo con autómatas Siemens S7-1200 y S7-1500.</li><li>Programación en lenguajes KOP (Ladder) y SCL.</li><li>Configuración y programación de sistemas HMI.</li><li>Comunicación y conexión entre pantallas HMI y PLC.</li><li>Configuración y manejo de distintos variadores de frecuencia.</li><li>Control de ejes: homing y movimientos absolutos.</li><li>GRAFCET y programación por estados.</li></ul></div><div><h3>Automatización de procesos industriales</h3><ul><li>Prácticas con estaciones de automatización industrial basadas en PLC S7-1200.</li><li>Clasificación y selección automática de piezas según color, tamaño y material.</li><li>Control de secuencias de producción y posicionamiento de piezas.</li><li>Automatización de procesos de mecanizado mediante estaciones de taladrado en paralelo.</li><li>Integración y coordinación de distintas estaciones de trabajo.</li></ul></div><div><h3>Sistemas electromecánicos</h3><ul><li>Experiencia en el mantenimiento preventivo y reactivo de elementos eléctricos y neumáticos.</li><li>Manejo práctico de sensores y actuadores industriales.</li><li>Motores: arranque directo, estrella-triángulo, inversión de giro y Dahlander.</li><li>Cableado: contactores, relés térmicos y protecciones.</li><li>Neumática: cilindros, electroválvulas y ventosas.</li><li>Medida con osciloscopio.</li></ul></div></div>
+
+<h2 id="destacados">Estación de taladrado automatizada</h2>
+<div class="two"><video controls playsinline preload="metadata" poster="img/poster.jpg" src="taladro.mp4"></video>
+<div><p>Célula con dos brazos con ventosa, plato giratorio, taladro y cinta de salida. Programada en SCL.</p>
+<ul><li>Referenciado del plato al arrancar y giros de 90°.</li><li>Los brazos cargan una pieza nueva y retiran la terminada a la vez.</li><li>Taladrado en paralelo con la recogida, para acortar el ciclo.</li><li>Reset, seta de emergencia y paso a manual detienen la estación.</li></ul>
+</div></div>
+<h3 style="margin:20px 0 0">Programa completo del taladrado (SCL)</h3><pre class="prog" tabindex="0">
+"man/autoUP"(CLK := "man/auto");
+"man/autoDOWN"(CLK := "man/auto");
+"sensorPlatoUP"(CLK := "Sensor_Aliniar_Plato");
+
+
+// TEMPORIZADOR DE LOS BRAZOS
+"tiempo".TON(
+             IN := "temporizar",
+             PT := "tiempotimer"
+);
+"tiempoTaladro".TON(IN:="temporizarTaladro",
+                    PT:="tiempotimerTaladro");
+
+
+
+
+// RESET Y PARADA
+IF "Reset" OR "Seta" OR "man/autoDOWN".Q THEN
+    
+    "RecogePiezaPlato" := 0;
+    "RecogePiezaInicio" := 0;
+    "piezaparataladrar" := 0;
+    
+    "Taladro" := 0;
+    "Taladro_giro" := 0;
+    "Trincadora" := 0;
+    
+    "Succionador" := 0;
+    "Cinta_Piezas" := 0;
+    "Motor_Plato" := 0;
+    
+    "temporizar" := 0;
+    "temporizarTaladro" := 0;
+    "TaladroTemporizadorActivo" := 0;
+    
+    "Estado" := 0;
+END_IF;
+    
+CASE "Estado" OF
+        
+        
+        // INICIALIZACION
+        
+    0:
+        "RecogePiezaInicio" := 0;
+        "RecogePiezaPlato" := 1;
+        
+        "Succionador" := 0;
+        "Motor_Plato" := 0;
+        
+        "Taladro" := 0;
+        "Taladro_giro" := 0;
+        "Trincadora" := 0;
+        
+        "Cinta_Piezas" := 0;
+        
+        "temporizar" := 0;
+        "temporizarTaladro" := 0;
+        "TaladroTemporizadorActivo" := 0;
+        
+        IF "MuevePiezasPlato" AND "man/autoUP".Q THEN
+            "Estado" := 1000;
+        END_IF;
+    //Homing 1000 y 1001
+    1000:
+        "Motor_Plato" := 1;
+        "Estado" := 1001;
+        
+    1001:
+        IF "sensorPlatoUP".Q THEN
+            "Motor_Plato" := 0;
+            "Estado" := 1;
+        END_IF;
+        
+        
+        
+        // ESPERAR PIEZA NUEVA
+        
+    1:
+        IF "Sensor_Pieza_Comienzo" THEN
+            
+            "RecogePiezaInicio" := 1;
+            "RecogePiezaPlato" := 0;
+            
+            "Estado" := 2;
+        END_IF;
+        
+        
+        
+        // BRAZOS EN POSICION DE RECOGIDA
+        
+    2:
+        IF "MuevePiezasInicio" THEN
+            
+            "Succionador" := 1;
+            
+            "tiempotimer" := T#1S;
+            "temporizar" := 1;
+            
+            "Estado" := 3;
+        END_IF;
+        
+        
+        
+        // SUJETAR PRIMERA PIEZA
+        
+    3:
+        IF "tiempo".Q THEN
+            
+            "temporizar" := 0;
+            
+            "RecogePiezaInicio" := 0;
+            "RecogePiezaPlato" := 1;
+            
+            "Estado" := 4;
+        END_IF;
+        
+        
+        
+        //  DEPOSITAR PRIMERA PIEZA
+        
+    4:
+        IF "MuevePiezasPlato" THEN
+            
+            "Succionador" := 0;
+            
+            "tiempotimer" := T#1S;
+            "temporizar" := 1;
+            
+            "Estado" := 5;
+        END_IF;
+        
+        
+        
+        // ESPERAR LIBERACION
+        
+    5:
+        IF "tiempo".Q THEN
+            
+            "temporizar" := 0;
+            
+            "Motor_Plato" := 1;
+            
+            "Estado" := 6;
+        END_IF;
+        
+        
+        //   GIRO DE 90 GRADOS
+        
+    6:
+        IF "sensorPlatoUP".Q THEN
+            
+            "Motor_Plato" := 0;
+            
+            //  taladrado
+            "Trincadora" := 1;
+            "Taladro_giro" := 1;
+            "Taladro" := 1;
+            
+            // brazos van a recoger
+            "RecogePiezaInicio" := 1;
+            "RecogePiezaPlato" := 0;
+            
+            "Estado" := 7;
+        END_IF;
+        
+        
+        //  TALADRADO Y RECOGIDA EN PARALELO
+        
+    7:
+        
+        // tiempo de taladrado
+        IF "piezaparataladrar" THEN
+            "PiezaEnTaladro" := 1;
+        ELSE
+            "piezaparataladrar" := 0;
+        END_IF;
+        IF "taladro_abajo" AND NOT "TaladroTemporizadorActivo" THEN
+            
+            "tiempotimerTaladro" := T#3S;
+            "temporizarTaladro" := 1;
+            
+            "TaladroTemporizadorActivo" := 1;
+        END_IF;
+        
+        
+        
+        IF "taladro_abajo" AND "MuevePiezasInicio" THEN
+            
+            "Succionador" := 1;
+            
+            "tiempotimer" := T#1S;
+            "temporizar" := 1;
+            
+            "Estado" := 8;
+        END_IF;
+        
+        
+        
+        //  SUJETAR LAS DOS PIEZAS
+        
+    8:
+        IF "tiempo".Q THEN
+            
+            "temporizar" := 0;
+            
+            // llevar pieza nueva a la mesa
+            // y pieza terminada a la salida
+            "RecogePiezaInicio" := 0;
+            "RecogePiezaPlato" := 1;
+            
+            "Estado" := 9;
+        END_IF;
+        IF "Sensor_Pieza_Comienzo" THEN
+            "piezaparataladrar" := 1;
+        ELSE
+            "piezaparataladrar" := 0;
+            
+        END_IF;
+        
+        
+        //  LLEGADA A POSICION DE DEPOSITO
+        
+    9:
+        IF "MuevePiezasPlato" THEN
+            
+            // Soltar las dos piezas simultaneamente
+            "Succionador" := 0;
+            
+            // Activar cinta para retirar pieza terminada
+            "Cinta_Piezas" := 1;
+            
+            "tiempotimer" := T#1S;
+            "temporizar" := 1;
+            
+            "Estado" := 10;
+        END_IF;
+        
+        
+        
+        //  ESPERAR A QUE LAS PIEZAS SE SUELTEN
+        
+    10:
+        IF "tiempo".Q THEN
+            
+            "temporizar" := 0;
+            
+            "Cinta_Piezas" := 0;
+            
+            "Estado" := 11;
+        END_IF;
+        
+        
+        
+        //  ESPERAR FIN DEL TALADRADO
+        
+    11:
+        IF "tiempoTaladro".Q THEN
+            
+            "temporizarTaladro" := 0;
+            "TaladroTemporizadorActivo" := 0;
+            
+            // Subir taladro
+            "Taladro" := 0;
+            
+            "Estado" := 12;
+        END_IF;
+        
+        
+        
+        // ESPERAR TALADRO ARRIBA
+        
+    12:
+        IF "taladro_arriba" THEN
+            
+            "Taladro_giro" := 0;
+            "Trincadora" := 0;
+            
+            // Ya se puede indexar la mesa
+            "Motor_Plato" := 1;
+            
+            "Estado" := 13;
+        END_IF;
+        
+        
+        
+        // SIGUIENTE GIRO DE 90 GRADOS
+        
+    13:
+        IF "sensorPlatoUP".Q AND "piezaparataladrar" THEN
+            
+            "Motor_Plato" := 0;
+            
+            // Los brazos vuelven a recoger:
+            // pieza nueva + pieza terminada
+            "RecogePiezaInicio" := 1;
+            "RecogePiezaPlato" := 0;
+            "Trincadora" := 1;
+            "Taladro_giro" := 1;
+            "Taladro" := 1;
+            "Estado" := 7;
+            
+        END_IF;
+        
+        IF "sensorPlatoUP".Q AND NOT "piezaparataladrar" THEN
+            "Motor_Plato" := 0;
+            "RecogePiezaInicio" := 1;
+            "RecogePiezaPlato" := 0;
+            "Estado" := 14;
+        END_IF;
+    14:
+        IF "MuevePiezasInicio" THEN
+            "temporizar" := 1;
+            "tiempotimer" := T#2s;
+            "Succionador" := 1;
+            "Estado" := 15;
+        END_IF;
+    15:
+        IF "tiempo".Q THEN
+            "temporizar" := 0;
+
+            "RecogePiezaInicio" := 0;
+            "RecogePiezaPlato" := 1;
+            
+            "Estado" := 16;
+        END_IF;
+        
+    16:
+        IF "MuevePiezasPlato" THEN
+            "Succionador" := 0;
+            "Estado" := 1;
+        END_IF;
+END_CASE;</pre>
+
+<h2>Estación de clasificación por color</h2>
+<div class="two"><div><p>Programa en SCL que identifica piezas plateadas, negras y naranjas con sensores capacitivo, inductivo y reflexivo, y las coloca con un manipulador de dos ejes y ventosa.</p>
+<ul><li>Secuencia por estados con homing y movimientos absolutos de ejes X e Y.</li><li>Matriz de 16 huecos gestionada por color; si no hay hueco, la pieza va a descarte.</li><li>Vaciado automático cuando la matriz se llena.</li><li>Gestión de fallos de eje, tiempos máximos y parada de emergencia.</li></ul>
+<p><strong>Un problema analizado:</strong> con piezas sueltas, el sensor capacitivo detectaba antes que el inductivo y podía confundir plata con naranja. Soluciones planteadas: ajustar la posición de los sensores o temporizar la lectura.</p>
+<p><a href="https://youtu.be/4jJLOfKLX1w" target="_blank" rel="noopener" style="display:inline-block;background:var(--acc);color:var(--bg);padding:10px 18px;font-weight:600;text-decoration:none">▶ Ver vídeo de la estación en YouTube</a><br><span class="tags">youtu.be/4jJLOfKLX1w</span></p></div>
+<div><p><strong>Distribución de la matriz</strong> (P plata, N negra, O naranja)</p><div class="grid"><i class="N">N1</i><i class="O">O4</i><i class="P">P4</i><i class="P">P6</i><i class="O">O1</i><i class="N">N2</i><i class="O">O5</i><i class="P">P3</i><i class="P">P1</i><i class="O">O2</i><i class="N">N3</i><i class="O">O6</i><i class="P">P5</i><i class="P">P2</i><i class="O">O3</i><i class="N">N4</i></div></div></div>
+<h3 style="margin:20px 0 0">Programa completo de clasificación (SCL)</h3><pre class="prog" tabindex="0">"man/autUP"(CLK:="Man/Auto"); //Con este conmutador se elige desde fuera manualmente si permites el trabajo con la estación o la inutilizas.
+
+"man/autDOWN"(CLK:="Man/Auto"); //flanco de bajada del mismo conmutador.
+
+"PARO_EMERG"(CLK:="Paro_Emergencia");
+
+"ind/indUP"(CLK:="IND/INT");    //flanco de subida del selector de desechado de piezas
+
+
+
+//Pulsador reset manda al FC6 RESET
+"Pulsa_Reset"(CLK := "Reset");
+IF "Pulsa_Reset".Q THEN
+
+    "estado" := 94;
+END_IF;
+
+
+
+IF "Paro_Emergencia" THEN
+    "Succion" := 1;
+    "Cinta" := 0;
+    "Baja" := 0;
+    "Baja o Sube" := 1;
+    "estado" := 99;
+END_IF;
+    
+
+
+//Este código está fuera de los estados porque ha de ejecutarse en cualquier estado:  7777777777777777777777777777777777777777777777777777777777777777777777
+//Normalmente aparecen aquí las llamadas a las funciones, para que sean consultadas en cada ciclo de scan del programa.
+//En la parte de control del flujo del programa por estados es donde se generan los flancos de subida que inicializan las funciones y se consulta si la función
+//ha finalizado su ejecución.
+
+//Un flanco de subida en este interruptor hace un reinicio del programa, con reinicio de ejes y búsqueda de homing en ambos ejes.
+IF "man/autUP".Q THEN
+    //para corregir el "bug" relatado unas líneas abajo: asegurarse antes de que el valor de iniciarTimeout es 0, que lo lea
+    //la función de temporizador y después ya le pondré un 1:   ******************************************************
+    IF "iniciarTimeout" THEN  //si es 1:
+        "iniciarTimeout" := 0; //lo pongo a 0
+        //este es un caso particular de llamar a una función dentro de la parte de los estados de control de flujo de programa.
+        //Se hace aquí para que esta función digiera en este momento, sin esperar al ciclo de scan siguiente, el cambio de:  "iniciarTimeout" := 0;
+        "TimeOUT".TON(IN := "iniciarTimeout",  
+                      PT := "tiempoTimeout");// llamo a la función para que digiera el 0. Pare la temporización que tenga en marcha.
+    END_IF;
+    
+    //****************************************************************************************************************
+    "estado" := 0; //inicio o reinicio los dos ejes. 
+    //gestión de timeout de la acción de energización de ejes:
+    "iniciarTimeout" := 1; //indico que se incie la función de timeout. POSIBLE FUTURO BUG, PUES PARTO DEL HECHO DE QUE ANTES DEBE VALER 0, PERO ¿y si acciono
+    //el conmutador en medio de una temporización? Entonces este 1 no parte de un pasado 0, luego seguiría con la cuenta anterior.
+    "tiempoTimeout" := t#5s; //Establezco 5 segundos como máximo para que se ejecute tanto el de x como el de y.
+    //Por si acaso el cilindro estaba bajado, doy órden para que suba, sin succión:
+    "Baja o Sube" := 1;
+    "Baja" := 0;
+    "Succion" := 0;
+END_IF;
+
+//Si al arrancar el plc el man/aut está en 0, no si inicializa ni el habilitar ejex ni el timeout, con lo que el programa quedaría en estado 0 sin hacer nada especial.
+//Si se produce un flanco de subida en el conmutador, entonces se inicializa el proceso de energizado y homing.
+//Si se produce un flanco de bajada del conmutador, entonces se resetean los ejes, por si arrastraran errores y se desenergizan solos los ejes, pero pararé la cinta:Lo hago en el estado 0.
+
+
+
+//Para evitar incertidumbres entre los estados de control del flujo del programa, cuando se desactive la estación por medio del conmutador
+//man/aut a 0, además de lo programado de desactivar los ejes, llevaré el estado del programa a 0:
+IF "man/autDOWN".Q THEN
+    "estado" := 0;
+    "Succion" := 0; //para asegurarme de que apago la succión de la pieza si así cojo al programa.
+    "Iniciar_Movimiento" := 0; //por si acaso.
+    "iniciarTimeout" := 0; //también lo reseteo.
+END_IF;
+
+
+
+//Función: temporizador empleado para establecer un tiempo de timeout en paralelo a la ejecución de ciertas funciones del eje tecnológico, para detertar su posible bloqueo.
+"TimeOUT".TON(IN:="iniciarTimeout",
+              PT:="tiempoTimeout");
+ 
+
+//Funciones que habilitan los ejes.  Encadenaré el final de una habilitación con el comiezo del siguiente. Sólo iniciaré el primero.
+"MC_Power_X"(Axis:="Eje_X",
+             Enable:="Man/Auto"); //El estado 1 de esta variable hace energizar el eje X.
+ //Si se conmuta manualmente a estado inactivo (valor 0 en Man/Auto), entonces se deshabilita este ejeX, lo cual hace que su estatus sea 0, y con ello
+ //inhabilita el eje Y con la orden de abajo. Con ello la estación se detiene y queda inoperativa allí donde la pille ese cambio.
+ //La variable StopMode, al no poner valor, considera el valor por defecto: 0, que es parada de emergencia con rampa estipulada en la configuración del eje.
+"MC_Power_Y"(Axis:="Eje_Y",
+             Enable:="MC_Power_X".Status); //Si el eje X acaba energizado bien esta variable se pondrá a 1, y será la orden para que se energice el eje Y.
+
+
+
+//Funciones de homing:    Encadenaré el final de un homing con el comiezo del siguiente. Sólo iniciaré el primero.
+"MC_Home_X"(Axis:="Eje_X",
+            Execute:= "iniciarHoming", //funciona por flanco de subida, controlado desde uno de los estados del programa.
+            Mode:=3); //Mode 3 quiere decir referenciado activo cada vez que se produzca un flanco de subida enla variable "iniciarHoming".
+"MC_Home_Y"(Axis := "Eje_Y",
+            Execute := "MC_Home_X".Done, //Una vez hecho el home de x se ejecutará el home de Y.
+            Mode := 3);
+
+
+//Funciones de movimientos absolutos:
+//Para visualizar posibles errores, establecer conexión online desde TIA y observar las variables de Error del DB de llamada a la función.
+//En ocasiones, cuando se empieza a programar algo nuevo, no se programa bien y falla el movimiento y conviene saber por qué.
+
+//Es muy importante tener en cuenta que no se deben dar las órdenes de movimientos a los dos ejes a la vez, pues la mecánica no lo permitiría, apareciendo fricciones
+//en los ejes mecánicos que producirían ligeras paradas de movimiento y pérdida de pasos.
+//Así las cosas: primero se mueve un eje y cuando éste ha terminado, entonces se da la orden al segundo eje:
+//
+//cambios hechos:
+//Movimiento absoluto gobernados con la misma var para que inicien el movimiento a la par
+"MC_MoveAbsolute_X"(Axis := "Eje_X",
+                    Execute := "Iniciar_Movimiento",
+                    Position := "Posicion_X", //valor de la coordenada X objetivo.
+                    Velocity := 30.0); //velocidad que se podría cambiar para observar el comportamiento. Si se pone el valor 40 el eje no va y da error de velocidad.
+"MC_MoveAbsolute_Y"(Axis := "Eje_Y",
+                    Execute := "Iniciar_Movimiento",
+                    Position := "Posicion_Y",  //valor de la coordenada Y objetivo.
+                    Velocity := 30.0); //con 30 va bien. Con 40 no va.
+
+//Funciones de ause de fallo del eje. Para reiniciarlo:
+"MC_Reset_X"(Axis:="Eje_X"); //Se ejecuta con la entrada execute desde el estado adecuado.
+"MC_Reset_Y"(Axis:="Eje_Y"); //Se ejecuta con la entrada execute desde el estado adecuado.
+
+
+
+
+//control del flujo de programa, por estados:
+CASE "estado" OF
+    0:  //estado 0 es el de partida. inicial.
+        //El inicio de la energización de los ejes se inició con El flanco de subida del conmutador manual.
+        //
+        //espero a que se confirme la energización del último eje: .........................................
+        IF "MC_Power_Y".Status THEN  //si se lee un 1 aquí es que tanto el eje X primero y el eje Y después se inicializaron bien.
+            "iniciarHoming" := 1;  //Genero la orden para que la función home empiece a actuar cuando lo lea. La del eje X
+            "iniciarTimeout" := 0; //aborto el timeout anterior. Lo preparo para el incio del siguiente timeout.
+            "tiempoTimeout" := t#300s; //Establezco 300 segundos como máximo para que se ejecute tante el home de x como el de y.
+            //Si se acabara antes abortaría la cuenta sin más consecuencia.
+            "estado" := 1; //cambio a nuevo estado donde gestionaré todo el homing.
+        ELSE
+            "Cinta" := 0; //paro la cinta por si antes estaba on.
+        END_IF;
+        //.......................... o a que salte el timeout.
+        IF "TimeOUT".Q THEN //si llego aquí al final de la cuenta es que hubo un error.
+            "estado" := 150; //Será un estado exclusi
+            //vo para el caso de ocurrir errores de timeout.
+            "iniciarTimeout" := 0; //lo dejo premarado para su siguiente uso futuro.
+            //podría poner un valor en una variable de error que inidicara el tipo de error y que se pudiera ver desde un HMI.
+        END_IF;
+        //En vez de lectura del temporizador del timeout se podría haber analizado alguna variable de error aportada por la función para
+        //detectar posibles anomalías en la ejecución de las órdenes.
+        
+        //Si al arrancar el PLC el man/aut está en 0, entonces ni saltará el Status ni el Timeout, pues ninguno se inicializó.
+        //Se queda en este estado el programa, esperando a que se produzca un flanco de subida en el interruptor en cuestión.
+        
+    1:  //inicio el timeout del homing:   (lo hago en un estado diferente por que en el anterior puse la variable iniciarTiemout a 0, y ha de pasar
+        //un ciclo de scan antes de que se pueda volver a iniciar a 1.
+        "iniciarTimeout" := 1;
+        "estado" := 2; //cambio de estado para gestión de los homing.
+        
+    2:  //control del homing de ambos ejes: incluido el timeout.
+        IF "MC_Home_Y".Done THEN //si se ejecuta bien el homing del eje y es que también se ejecutó bien el homing de X.
+            "estado" := 3; //nuevo estado desde el que empezar nuevas acciones....
+            "iniciarTimeout" := 0; //aborto el timeout.
+            "iniciarHoming" := 0; //reseteo el valor para una futura puesta a 1 del mismo suponga un flanco de subida.
+        END_IF;
+        //SI SE EJECUTAN LAS DOS CONDICIONES SE EJECUTA EL IF DE ABAJO, se podria cambia con un if else
+        IF "TimeOUT".Q THEN  //si salta el timeout es que se ha tardado más tiempo de la cuenta en las tareas de homing: Problemas.
+            "estado" := 150; //Será un estado exclusivo para el caso de ocurrir errores de timeout.
+            "iniciarTimeout" := 0; //lo dejo preparado para su siguiente uso futuro.
+            "iniciarHoming" := 0; //reseteo el valor para una futura puesta a 1 del mismo suponga un flanco de subida.
+            //podría poner un valor en una variable de error que inidicara el tipo de error y que se pudiera ver desde un HMI.
+        END_IF;
+        //En vez de lectura del temporizador del timeout se podría haber analizado alguna variable de error aportada por la función para
+        //detectar posibles anomalías en la ejecución de las órdenes.
+        
+    3: //estado inicial de operatividad. Desde aquí se gestionarían acciones de movimientos absolutos, con subida y bajada
+        //de cilindros. 
+        //Se emplearán más estados sucesivos para ir dando forma al programa.
+        //Se debe recordar que un flanco de subida en el man/aut supondría, estando en cualquier estado de trabajo, que se apagan los ejes,
+        //se vuelven a iniciar y se busca home, para acabar en estado 3. Recuerdo que un flanco de subida tiene un flanco de bajada previo.
+        
+        //Poner cinta en funcionamiento:
+        IF NOT "Sensor Capacitivo" THEN
+            "Cinta" := 0;
+        ELSE
+            "Cinta" := 1;
+        END_IF;
+        
+        //coordenadas absolutas, desde el home, para recoger la pieza que ha sido detectada:
+        "Posicion_X" := 0.0; //valor de coordenada para recoger la pieza. Es el homeX
+        "Posicion_Y" := 229; //quito 3 mm porque pisa el final de carrera de fin de eje con el valor 232.
+        //Importante: en la estación que todavía conserva el sensor de succión, esta coordenada debería reducirse a 225, pues pisa el final de carrera de ese eje Y.
+        //Si no se modificara esta coordenada, hay que retirar ligeramente el final de carrera del eje para que no sea contactado por el eje al ir a coger la pieza.
+        //Este cambio habría que replicarlo en otras instrucciones del programa que se refieren a ir a coger la pieza, en el eje Y.
+        
+        //"Posicion_Y" := 232; //valor de coordenada para recoger la pieza. 55.5x3 + 65.5 = 232. 
+        //55,5 mm entre dos posiciónes contiguas de la matriz, Hay que desplazar 3 "Posiciones" completas desde Home, más la distancia entre
+        //la posición más cercana de la matriz al lugar donde para la pieza entrante, que en línea recta al home es de 65,5 mm.
+        
+        //las entradas de los sensores están conectadas a una SB que funciona con los valores invertidos: 1 no pieza, 0 pieza.
+        //por ello hay que invertir con NOT en esta parte del código:
+        IF NOT "Sensor Capacitivo" THEN
+            //hay pieza:
+            //Cambio al estado 4 que es donde se recogerá la pieza entrante. Después, en el estado 5 se buscará dónde ubicarla:
+            "estado" := 4;
+            "Iniciar_Movimiento" := 1; //órden para ir a recoger la pieza llegada. Movimiento Absoluto. Genera el flanco de subida.
+            
+            //Cuando las piezas se acumulan en la cinta una tras otra, la detección de la pieza en cuestión frente a los sensores no falla nunca, pero cuando
+            //las piezas van llegando sueltas y espaciadas, es común que confunda las platas con las naranjas. Ello es así porque según llega la pieza el capacitivo se 
+            //entera un poco antes que el inductivo de la presencia de la pieza, y activa esta parte del código. En ese momento de activación del capacitivo se toma la 
+            //medida del inductivo, que todavía no ha detectado la pieza a su altura, con lo que se lee antes de tiempo, confundiendo la pieza. Para arreglar este problema
+            //habría que practicar un ajuste mecánico de los sensores para que el capacitivo fuera el último, y no el primero. O introducir una temporización de medio segundo
+            //pasando a otro estado intermedio, antes de leer los otros sensores que indican el tipo de pieza que ha llegado.
+            
+            //SI DA ERROR PONGO UN TEMPORIZADOR
+            
+            //Determinaré el color de la pieza:
+            IF NOT "Sensor Inductivo" AND NOT "Sensor Reflexivo" THEN
+                //pieza plateada:
+                "PIEZA" := 1; //1: PLATA, 2: NEGRA, 3: NARANJA.  0:no hay pieza que procesar.
+            ELSE //serán 0 uno ó los dos sensores extras:
+                IF NOT "Sensor Reflexivo" THEN //pieza naranja:
+                    "PIEZA" := 3;
+                ELSE //puede ser que el sensor inductivo y el reflexivo sean 0: pieza negra. NO se contempla el inductivo y el capacitivos solos.
+                    //pieza negra:
+                    "PIEZA" := 2;
+                END_IF;
+            END_IF;
+        END_IF;
+    4: // Esperar a que terminen los dos movimientos de los ejes.
+        
+        IF "MC_MoveAbsolute_X".Done AND "MC_MoveAbsolute_Y".Done THEN
+            
+            // Los dos ejes han llegado a la posición de recogida.
+            
+            "Succion" := 1;
+            "Baja" := 1;
+            "Baja o Sube" := 1;
+            
+            // Inicio temporización de recogida.
+            "iniciarTimeout" := 1;
+            "tiempoTimeout" := t#1s;
+            
+            // Desactivo la orden de movimiento absoluto.
+            "Iniciar_Movimiento" := 0;
+            
+            // Paso al estado 41 para buscar el hueco disponible.
+            "estado" := 41;
+            
+        END_IF;
+        
+        "Control_errores_en_ejes"();
+        
+    41: // Identificación del color y búsqueda del primer hueco libre.
+        
+        // 1) Número de huecos disponibles según el color.
+        
+        
+        
+        CASE "PIEZA" OF
+                
+            1:
+                "maxhueco" := 6; // Plata
+                
+            2:
+                "maxhueco" := 4; // Negra
+                
+            3:
+                "maxhueco" := 6; // Naranja
+                
+        END_CASE;
+        
+        
+        
+        
+        // 2) Busco el primer hueco libre.
+        
+        IF "maxhueco" &gt; 0 THEN
+            
+            FOR "indice" := 1 TO "maxhueco" DO
+                
+                CASE "PIEZA" OF
+                        
+                    1: // Plata
+                        
+                        IF NOT "piezas".plata["indice"] THEN
+                            
+                            "piezas".plata["indice"] := 1;
+                            "hueco" := "indice";
+                        ELSE
+                            "hueco" := 0;
+                            
+                        END_IF;
+                        
+                        
+                    2: // Negra
+                        
+                        IF NOT "piezas".negra["indice"] THEN
+                            
+                            "piezas".negra["indice"] := 1;
+                            "hueco" := "indice";
+                        ELSE
+                            "hueco" := 0;
+                            
+                        END_IF;
+                        
+                        
+                    3: // Naranja
+                        
+                        IF NOT "piezas".naranja["indice"] THEN
+                            
+                            "piezas".naranja["indice"] := 1;
+                            "hueco" := "indice";
+                        ELSE
+                            "hueco" := 0;
+                            
+                        END_IF;
+                        
+                END_CASE;
+                
+                
+                // Si encuentro un hueco libre, dejo de buscar.
+                
+                IF "hueco" &gt; 0 THEN
+                    EXIT;
+                END_IF;
+                
+            END_FOR;
+            
+            
+            // Paso al estado 42 para calcular las coordenadas.
+            
+            "estado" := 42;
+            
+        ELSE
+            
+            // Color no reconocido.
+            "estado" := 150;
+            
+        END_IF;
+    42: // Cálculo de las coordenadas X e Y del destino.
+        
+        
+        // Si no hay huecos libres, llevo la pieza a descarte.
+        
+        IF "hueco" = 0 THEN //Puedes ser que sea hueco = 0
+            
+            "Posicion_X" := 166.5;
+            "Posicion_Y" := 229.0;
+            
+            "estado" := 5;
+            
+        ELSE
+            
+            // Inicializo las coordenadas para evitar valores antiguos.
+            
+            
+            // Calculo las coordenadas según el color y el hueco.
+            
+            CASE "PIEZA" OF
+                    
+                1: // PLATA (esquinas)
+                    
+                    CASE "hueco" OF
+                            
+                        1:
+                            "fx" := 0;
+                            "cy" := 1;
+                            
+                        2:
+                            "fx" := 1;
+                            "cy" := 0;
+                            
+                        3:
+                            "fx" := 3;
+                            "cy" := 2;
+                            
+                        4:
+                            "fx" := 2;
+                            "cy" := 3;
+                        5:
+                            "fx" := 0;
+                            "cy" := 0;
+                        6:
+                            "fx" := 3;
+                            "cy" := 3;
+                            
+                    END_CASE;
+                    
+                    
+                2: // NEGRA (diagonal principal)
+                    
+                    CASE "hueco" OF
+                            
+                        1:
+                            "fx" := 0;
+                            "cy" := 3;
+                            
+                        2:
+                            "fx" := 1;
+                            "cy" := 2;
+                            
+                        3:
+                            "fx" := 2;
+                            "cy" := 1;
+                            
+                        4:
+                            "fx" := 3;
+                            "cy" := 0;
+                            
+                    END_CASE;
+                    
+                    
+                3: // NARANJA (diagonales contiguas)
+                    
+                    CASE "hueco" OF
+                            
+                        1:
+                            "fx" := 0;
+                            "cy" := 2;
+                            
+                        2:
+                            "fx" := 1;
+                            "cy" := 1;
+                            
+                        3:
+                            "fx" := 2;
+                            "cy" := 0;
+                            
+                        4:
+                            "fx" := 1;
+                            "cy" := 3;
+                            
+                        5:
+                            "fx" := 2;
+                            "cy" := 2;
+                            
+                        6:
+                            "fx" := 3;
+                            "cy" := 1;
+                            
+                    END_CASE;
+                    
+                    
+            END_CASE;
+            "estado" := 43;
+            
+        END_IF;
+    43:
+        // Compruebo que las coordenadas sean válidas.
+        
+        IF ("fx" &gt;= 0) AND ("cy" &gt;= 0) THEN
+            
+            // Conversión de coordenadas de matriz a milímetros.
+            
+            "Posicion_X" := DINT_TO_REAL("fx") * 55.5;
+            "Posicion_Y" := DINT_TO_REAL("cy") * 55.5;
+            
+            // Paso al estado 5.
+            
+            "estado" := 5;
+            
+        ELSE
+            
+            // Error de cálculo de coordenadas.
+            
+            "estado" := 150;
+            
+        END_IF;
+        
+        
+    5: //espero al final de la cuenta:
+        IF "TimeOUT".Q AND "Final de carrera bajo" THEN
+            "iniciarTimeout" := 0; //reseteo la variable.
+            //subo succionando:
+            "Baja" := 0;
+            //Hago que la función digiera la puesta a 0 de la variable de inicio.
+            //Podría haber creado un estado intermedio para que se digeriera este cambio, pero en este caso decidí llamar a la función exclusivamente
+            //para que hiciera la digestión del cambio, en el mismo estado.
+            "TimeOUT".TON(IN := "iniciarTimeout",
+                          PT := "tiempoTimeout");
+            //inicio nueva cuenta de 2 segundos de espera:
+            "iniciarTimeout" := 1; //inicio cuenta para esperar otros dos segundos:
+            //Realmente se iniciará en el siguiente ciclo de scan cuando el programa, en la ejecución del OB1, encuentre la llamada a función de 
+            //temporización. Aquí no fuerzo a que la encuentre justo a continuación, como sí he hecho justo arriba.
+            "estado" := 6;  //cambio de estado para controlar la siguiente ejecución.
+            
+        END_IF;
+        
+    6: //Espera a que llegue el cilindro arriba.
+        IF "TimeOUT".Q AND "Final de carrera arriba" THEN
+            "iniciarTimeout" := 0; //reseteo la variable.
+            "Iniciar_Movimiento" := 1; //indico el comienzo del movimiento absoluto a las nuevas coordenadas de posición X e Y. Calculadas en el estado 4.
+            
+            "estado" := 7; //estado de espera a que finalice el movimiento absoluto.
+        END_IF;
+        
+    7: //El de soltar la pieza:
+        //Se espera a que acabe el movimiento de los ejes: las funciones se ejecutan en el OB1 fuera de estado.
+        IF "MC_MoveAbsolute_X".Done AND "MC_MoveAbsolute_Y".Done THEN
+            //fin del movimiento: cojo la pieza: se baja succionando:
+            //"Succion" := 1; //ya estaba en on.
+            "Baja" := 1; //vuelvo a activarlo para que ahora baje succionando.
+            "Baja o Sube" := 1; //ya estaba en 1 de antes.
+            //retorno variable a su estado de reposo:
+            "Iniciar_Movimiento" := 0;
+            
+            //lo mando al estado 8 donde esperaré a que haya bajado el cilindro para soltar la pieza:
+            "estado" := 8;
+        END_IF;
+        
+        //Control de posibles errores durante la ejecución del movimiento absoluto:
+        //También se podría hacer el control de errores mirando los errores de las funciones mc_power, que replican todos los errores en cualquier otra función MC.
+        //La llamada a esa función vía mc_power podría estar fuera de los estados, que se ejecutara con cada OB1. No haría falta invocarla en los estados. Y sólo se haría una vez.
+        
+        
+        //"Control_errores_en_ejes"();
+        
+    8: //espero a que baje el cilindro:     Para programadores avanzados habría que activar un timeout de esta acción para poder detectar bloqueos físicos del cilindro. 
+
+        IF "Final de carrera bajo" THEN
+            "iniciarTimeout" := 1;
+            "tiempoTimeout" := t#500ms;
+            
+            "Succion" := 0; //dejo de succionar
+            //cambio al estado 9 para que espere a que haya subido el cilindro para después volver al estado 3 de inicio de más acciones:
+            "estado" := 85;
+        END_IF;
+        
+    85:
+        IF "TimeOUT".Q THEN
+            //ha llegado abajo, luego habrá soltado la pieza. No espero más para subirla: sin succión ahora:
+            "Baja" := 0; //con este cambio subirá
+            "estado" := 9;
+        END_IF;
+   
+        
+    9: //Espero a que haya subido para continuar.
+        "iniciarTimeout" := 0;
+        IF "Final de carrera arriba" THEN
+            
+            "Baja o Sube" := 0;
+            
+            // Compruebo si están ocupadas las 14 posiciones.
+            
+            IF "piezas".plata[1]
+                AND "piezas".plata[2]
+                AND "piezas".plata[3]
+                AND "piezas".plata[4]
+                AND "piezas".plata[5]
+                AND "piezas".plata[6]
+                //negras
+                AND "piezas".negra[1]
+                AND "piezas".negra[2]
+                AND "piezas".negra[3]
+                AND "piezas".negra[4]
+                //naranjas
+                AND "piezas".naranja[1]
+                AND "piezas".naranja[2]
+                AND "piezas".naranja[3]
+                AND "piezas".naranja[4]
+                AND "piezas".naranja[5]
+                AND "piezas".naranja[6] THEN
+                
+                // matriz llena inicio el vaciado.
+                "estado" := 10;
+                
+            ELSE
+                
+                // Todavía quedan posiciones disponibles.
+                "estado" := 3;
+                
+            END_IF;
+            
+        END_IF;
+    10: // repito codigo 43
+        // Busco la siguiente pieza que hay que retirar.
+        
+        "hueco" := 0;
+        
+        
+        // 1) Busco primero piezas plateadas.
+        
+        FOR "indice" := 1 TO 6 DO
+            
+            IF "piezas".plata["indice"] THEN
+                
+                "PIEZA" := 1;
+                "hueco" := "indice";
+                
+                EXIT;
+                
+            END_IF;
+            
+        END_FOR;
+        
+        
+        // 2) Si no hay plata pendiente, busco piezas negras.
+        
+        IF "hueco" = 0 THEN
+            
+            FOR "indice" := 1 TO 4 DO
+                
+                IF "piezas".negra["indice"] THEN
+                    
+                    "PIEZA" := 2;
+                    "hueco" := "indice";
+                    
+                    EXIT;
+                    
+                END_IF;
+                
+            END_FOR;
+            
+        END_IF;
+        
+        
+        // 3) Si tampoco hay negras, busco piezas naranjas.
+        
+        IF "hueco" = 0 THEN
+            
+            FOR "indice" := 1 TO 6 DO
+                
+                IF "piezas".naranja["indice"] THEN
+                    
+                    "PIEZA" := 3;
+                    "hueco" := "indice";
+                    
+                    EXIT;
+                    
+                END_IF;
+                
+            END_FOR;
+            
+        END_IF;
+        
+        
+        // 4) Si he encontrado una pieza, calculo dónde está.
+        
+        IF "hueco" &gt; 0 THEN
+            
+
+            CASE "PIEZA" OF
+                    
+                1: // PLATA
+                    
+                    CASE "hueco" OF
+                            
+                        1:
+                            "fx" := 0;
+                            "cy" := 1;
+                            
+                        2:
+                            "fx" := 1;
+                            "cy" := 0;
+                            
+                        3:
+                            "fx" := 3;
+                            "cy" := 2;
+                            
+                        4:
+                            "fx" := 2;
+                            "cy" := 3;
+                        5:
+                            "fx" := 0;
+                            "cy" := 0;
+                        6:
+                            "fx" := 3;
+                            "cy" := 3;
+                            
+                    END_CASE;
+                    
+                    
+                2: // NEGRA
+                    
+                    CASE "hueco" OF
+                            
+                        1:
+                            "fx" := 0;
+                            "cy" := 3;
+                            
+                        2:
+                            "fx" := 1;
+                            "cy" := 2;
+                            
+                        3:
+                            "fx" := 2;
+                            "cy" := 1;
+                            
+                        4:
+                            "fx" := 3;
+                            "cy" := 0;
+                            
+                    END_CASE;
+                    
+                    
+                3: // NARANJA
+                    
+                    CASE "hueco" OF
+                            
+                        1:
+                            "fx" := 0;
+                            "cy" := 2;
+                            
+                        2:
+                            "fx" := 1;
+                            "cy" := 1;
+                            
+                        3:
+                            "fx" := 2;
+                            "cy" := 0;
+                            
+                        4:
+                            "fx" := 1;
+                            "cy" := 3;
+                            
+                        5:
+                            "fx" := 2;
+                            "cy" := 2;
+                            
+                        6:
+                            "fx" := 3;
+                            "cy" := 1;
+                            
+                    END_CASE;
+                    
+            END_CASE;
+            
+           
+            
+            IF ("fx" &gt;= 0) AND ("cy" &gt;= 0) THEN
+                
+                "Posicion_X" := DINT_TO_REAL("fx") * 55.5;
+                "Posicion_Y" := DINT_TO_REAL("cy") * 55.5;
+                
+                // Inicio movimiento hacia la pieza.
+                
+                "Iniciar_Movimiento" := 1;
+                
+                "estado" := 11;
+                
+            ELSE
+                
+                "estado" := 150;
+                
+            END_IF;
+            
+            
+        ELSE
+            
+            // Ya no quedan piezas en la matriz.
+            // Regreso al funcionamiento normal.
+            
+            "Iniciar_Movimiento" := 0;
+            "Succion" := 0;
+            "Baja" := 0;
+            "Baja o Sube" := 0;
+            "iniciarTimeout" := 0;
+            
+            "estado" := 3;
+            
+        END_IF;
+    11: // Espero a que los dos ejes lleguen a la pieza.
+        "Cinta" := 1;
+        IF "MC_MoveAbsolute_X".Done AND "MC_MoveAbsolute_Y".Done THEN
+            // paro el cilindro
+            "Iniciar_Movimiento" := 0;
+            
+            // Cojo la pieza.
+            
+            "Succion" := 1;
+            "Baja" := 1;
+            "Baja o Sube" := 1;
+            
+            // Tiempo de espera para consolidar la succión.
+            
+            "iniciarTimeout" := 1;
+            "tiempoTimeout" := t#1s;
+            
+            "estado" := 12;
+            
+        END_IF;
+        
+        "Control_errores_en_ejes"();
+        
+        
+    12: // Espero a que la pieza haya sido recogida.
+
+
+        IF "TimeOUT".Q AND "Final de carrera bajo" THEN
+
+            "iniciarTimeout" := 0;
+
+            // Subo con la pieza succionada.
+
+            "Baja" := 0;
+
+            "estado" := 13;
+
+        END_IF;
+    13:
+        IF "Final de carrera arriba" THEN
+            "Posicion_X" := LREAL_TO_REAL(165.5);
+            "Posicion_Y" := LREAL_TO_REAL(229.0);
+            "Iniciar_Movimiento" := 1;
+            "estado" := 14;
+        END_IF;
+    14: // Espero a que los dos ejes lleguen al descarte.
+        
+        IF "MC_MoveAbsolute_X".Done AND "MC_MoveAbsolute_Y".Done THEN
+            
+            "Iniciar_Movimiento" := 0;
+            
+            // Dejo de succionar y bajo para soltar la pieza.
+            
+            "Succion" := 1;
+            "Baja" := 1;
+            "Baja o Sube" := 1;
+            
+            "iniciarTimeout" := 1;
+            "tiempoTimeout" := t#1s;
+            
+            "estado" := 15;
+            
+        END_IF;
+        
+        "Control_errores_en_ejes"();
+    15: // Espero a que la pieza haya sido depositada.
+        
+        IF "TimeOUT".Q AND "Final de carrera bajo" THEN
+            
+            "iniciarTimeout" := 0;
+            //dejo de succionar la pieza
+            "Succion" := 0;
+            // Subo el cilindro.
+            
+            "Baja" := 0;
+            
+            "estado" := 16;
+            
+        END_IF;
+    16: // Espero a que el cilindro esté arriba.
+        // Después libero el hueco correspondiente en el DB.
+        
+        "tiempoTimeout" := t#1s;
+        "iniciarTimeout" := 1;
+        
+        IF "TimeOUT".Q AND "Final de carrera arriba" THEN
+            
+            "iniciarTimeout" := 0;
+            
+            "Baja o Sube" := 0;
+            
+            // Marco como libre la posición que acabo de vaciar.
+            
+            CASE "PIEZA" OF
+                    
+                1: // PLATA
+                    
+                    "piezas".plata["hueco"] := 0;
+                    
+                2: // NEGRA
+                    
+                    "piezas".negra["hueco"] := 0;
+                    
+                3: // NARANJA
+                    
+                    "piezas".naranja["hueco"] := 0;
+                    
+            END_CASE;
+            
+            
+            // Vuelvo al estado 10 para buscar otra pieza.
+            
+            "estado" := 10;
+            
+        END_IF;
+    94: //Comprobacion de error de eje X
+        IF "MC_Power_X".Error THEN
+            "errorX" := 1; //para saber que ha fallado el ejeX.
+            "estado" := 96;//lo mando al estado 96, donde realizaré acciones de parada primero, y después de acuse de fallo tras corregirlo.
+        ELSE
+            "estado" := 95;
+        END_IF;
+        "iniciarHoming" := 0;
+    95://Comnprobacion de error de eje Y
+        IF "MC_Power_Y".Error THEN
+            "errorY" := 1; //fallo del Y. 
+            "estado" := 96; //lo mando al estado 96, donde realizaré acciones de parada primero, y después de acuse de fallo tras corregirlo.
+            //A través de un HMI se deberían crear enlaces a las variables "MC_MoveAbsolute_X".ErrorID y la del eje Y para poder investigar el error.
+        ELSE
+            "estado" := 99;
+        END_IF;
+        
+        
+    96: //Estado intermedio para realirar una parada del eje en el momento en que se conozca la existencia de un error en el Motion Control.
+        //No interesa dejar al eje que se pare solo tras un error, pues continúa alocadamente hasta parar:
+        
+        //Posiciono la ventosa arriba, sin succión, para el caso en que no lo estuviera ya:
+        "Baja" := 0; //con este cambio subirá el cilindro.
+        "Succion" := 1; //dejo de succionar
+        "Baja o Sube" := 1; //desconecto el cilindro y lo dejo arriba, en reposo
+        //También pararé la cinta transportadora:
+        "Cinta" := 0;
+        
+        //Esta acción es fundamental para el acuse de fallo: Puesta a 1 inició el movimiento absoluto de X para luego pasarlo a Y. si falla la función, pero 
+        //todavía permanece activada la orden que inició ese movimiento fallido, la función no acusará el fallo cuando se practique el reset:
+        "Iniciar_Movimiento" := 0;
+        
+        //Estado para procesar un error durante el uso del Motion Control. Se intentará practicar un acuse de fallo para proceder a realizar un nuevo home
+        //y continuar el programa con normalidad.
+        //El operario hará las comprobaciones necesarias, y cuando crea que todo esté arreglado, pulsará el botón de Marcha:
+        
+        // Da igual flanco que nivel de Marcha para esta acción, aunque el botón será fisicamente un pulsador, con estado estable en 0.
+        IF "errorX" THEN
+            "MC_Reset_X".Execute := 1; //genero flanco de subida.
+            "estado" := 97; //lo mando al estado para el acuse de fallo:
+        END_IF;
+        IF "errorY" THEN
+            "MC_Reset_Y".Execute := 1; //genero flanco de subida.
+            "estado" := 97; //lo mando al estado para el acuse de fallo:
+        END_IF;
+        
+        IF NOT "errorX" AND NOT "errorY" THEN
+            "estado" := 99;
+        END_IF;
+        
+    97: //Esperar a que se confirme el acuse de fallo e iniciar un nuevo homing volviendo a un estado operativo:      
+        
+        //El error ha sido acusado si El parámetro de entrada "Done" muestra El valor TRUE y la variable del objeto tecnológico &lt;Nombre del eje:&gt;.StatusBits.Error El valor FALSE.
+        IF "errorX" THEN
+            IF "MC_Reset_X".Done THEN
+                "MC_Reset_X".Execute := 0; //hay que volver a 0 para futuros usos.
+                "errorX" := 0; //reseteo la variable.
+                //gestión de timeout de la acción de energización de ejes:
+                "iniciarTimeout" := 1; //indico que se incie la función de timeout. POSIBLE FUTURO BUG, PUES PARTO DEL HECHO DE QUE ANTES DEBE VALER 0, PERO ¿y si acciono
+                //el conmutador en medio de una temporización? Entonces este 1 no parte de un pasado 0, luego seguiría con la cuenta anterior.
+                "tiempoTimeout" := t#15S;
+                "estado" := 99;
+            END_IF;
+        END_IF;
+        
+        IF "errorY" THEN
+            IF "MC_Reset_Y".Done THEN
+                "MC_Reset_Y".Execute := 0; //vuelta a 0 para futuros usos.
+                "errorY" := 0; //reseteo la variable.
+                //gestión de timeout de la acción de energización de ejes:
+                "iniciarTimeout" := 1; //indico que se incie la función de timeout. POSIBLE FUTURO BUG, PUES PARTO DEL HECHO DE QUE ANTES DEBE VALER 0, PERO ¿y si acciono
+                //el conmutador en medio de una temporización? Entonces este 1 no parte de un pasado 0, luego seguiría con la cuenta anterior.
+                "tiempoTimeout" := t#15S;
+                "estado" := 99;
+            END_IF;
+        END_IF;
+        
+        
+        
+        
+        
+    99://Inicio Homing
+        IF "MC_Power_Y".Status THEN
+            "iniciarHoming" := 1;
+            "estado" := 101;
+        END_IF;
+        
+        
+        
+    101://Llevo la pieza a descarte
+        
+        IF "MC_Home_Y".Done THEN //Si todos los ejes están OK
+            "Posicion_X" := 166.5; //valor de coordenada para soltar la pieza. 3x55.5 = 166.5
+            //"Posicion_Y" := 232.0; //valor de coordenada para soltar la pieza.  55.5x3 + 65.5 = 232.
+            "Posicion_Y" := 229.0;//3mm menos para que no pise el final de carrera de fin de eje.
+            "Iniciar_Movimiento" := 1;
+            "iniciarHoming" := 0;
+            "estado" := 103;
+        END_IF;
+        
+    103://Soltar la pieza si la hubiese
+        
+        
+        IF "MC_MoveAbsolute_X".Done AND "MC_MoveAbsolute_Y".Done THEN
+            "Iniciar_Movimiento" := 0;
+            "Baja" := 1; //vuelvo a activarlo para que ahora baje succionando.
+        END_IF;
+        
+        
+        IF "Final de carrera bajo" THEN  //ha llegado abajo, luego habrá soltado la pieza. No espero más para subirla: sin succión ahora:
+            "Succion" := 0; //dejo de succionar
+            "Baja" := 0; //con este cambio subirá
+            "estado" := 3;
+        END_IF;
+        
+    125://Seta de emergencia
+        IF "PARO_EMERG".Q THEN
+            "Iniciar_Movimiento" := 0;
+            "Baja o Sube" := 1;
+            "Baja" := 0;
+            "Succion" := 1;
+        END_IF;
+        
+        
+    150://Esto parada timeout por fallos en la ejecucion del programa
+        "fx" := "fx";
+        "cy" := "cy";
+        "maxhueco" := "maxhueco";
+        "PIEZA" := "PIEZA";
+        "Posicion_X" := "Posicion_X";
+        "Posicion_Y" := "Posicion_Y";
+        "indice" := "indice";
+        "hueco" := "hueco";
+        
+        ;
+    ELSE  // Statement section ELSE. En un principio no ponogo código en esta parte. Podría borrarla, pero la dejo...
+        ;
+END_CASE;</pre>
+
+<h2 id="cableado">Montajes y esquemas eléctricos</h2><div class="cards"><article class="card"><h3>Arranque estrella-triángulo con inversión de giro</h3><p>Arranque a intensidad reducida en los dos sentidos, con cambio a triángulo temporizado.</p><p class="tags">Cableado · Contactores · Temporizador</p><div class="figs"><button class="fig" data-full="img/s3.jpg" aria-label="Ampliar: Montaje en panel"><img src="img/s3.jpg" alt="Montaje en panel" loading="lazy"><span>Montaje en panel</span></button><button class="fig" data-full="img/s1.jpg" aria-label="Ampliar: Potencia"><img src="img/s1.jpg" alt="Potencia" loading="lazy"><span>Potencia</span></button><button class="fig" data-full="img/s2.jpg" aria-label="Ampliar: Mando"><img src="img/s2.jpg" alt="Mando" loading="lazy"><span>Mando</span></button></div></article><article class="card"><h3>Motor Dahlander con inversión de giro</h3><p>Motor de dos velocidades que puede girar en ambos sentidos.</p><p class="tags">Cableado · Protecciones · Enclavamientos</p><div class="figs"><button class="fig" data-full="img/s9.jpg" aria-label="Ampliar: Montaje en panel"><img src="img/s9.jpg" alt="Montaje en panel" loading="lazy"><span>Montaje en panel</span></button><button class="fig" data-full="img/s8.jpg" aria-label="Ampliar: Esquema"><img src="img/s8.jpg" alt="Esquema" loading="lazy"><span>Esquema</span></button></div></article><article class="card"><h3>Motor Dahlander de dos velocidades</h3><p>Selección de velocidad lenta o rápida mediante pulsadores.</p><p class="tags">Diseño de esquemas</p><div class="figs"><button class="fig" data-full="img/s4.jpg" aria-label="Ampliar: Potencia"><img src="img/s4.jpg" alt="Potencia" loading="lazy"><span>Potencia</span></button><button class="fig" data-full="img/s5.jpg" aria-label="Ampliar: Mando"><img src="img/s5.jpg" alt="Mando" loading="lazy"><span>Mando</span></button></div></article><article class="card"><h3>Dahlander con cambio temporizado</h3><p>El paso de una velocidad a otra se hace de forma automática.</p><p class="tags">Diseño de esquemas · Temporizadores</p><div class="figs"><button class="fig" data-full="img/s6.jpg" aria-label="Ampliar: Potencia"><img src="img/s6.jpg" alt="Potencia" loading="lazy"><span>Potencia</span></button><button class="fig" data-full="img/s7.jpg" aria-label="Ampliar: Mando"><img src="img/s7.jpg" alt="Mando" loading="lazy"><span>Mando</span></button></div></article><article class="card"><h3>Inversión de giro de motor monofásico</h3><p>Cambio de sentido de un motor monofásico con condensador.</p><p class="tags">Diseño de esquemas</p><div class="figs"><button class="fig" data-full="img/s10.jpg" aria-label="Ampliar: Potencia"><img src="img/s10.jpg" alt="Potencia" loading="lazy"><span>Potencia</span></button><button class="fig" data-full="img/s11.jpg" aria-label="Ampliar: Mando"><img src="img/s11.jpg" alt="Mando" loading="lazy"><span>Mando</span></button></div></article><article class="card"><h3>Rectificador de media onda</h3><p>Montaje en placa de pruebas y medida de la señal con osciloscopio.</p><p class="tags">Electrónica · Instrumentación</p><div class="figs"><button class="fig" data-full="img/s12.jpg" aria-label="Ampliar: Montaje"><img src="img/s12.jpg" alt="Montaje" loading="lazy"><span>Montaje</span></button><button class="fig" data-full="img/s13.jpg" aria-label="Ampliar: Osciloscopio"><img src="img/s13.jpg" alt="Osciloscopio" loading="lazy"><span>Osciloscopio</span></button></div></article></div>
+<h2 id="plc">Proyectos en Ladder</h2><div class="cards"><article class="card"><h3>Puerta de garaje</h3><p>Apertura con llave, cierre temporizado, célula fotoeléctrica ante obstáculos, finales de carrera y seta de emergencia.</p><p class="tags">S7-1200 · KOP · Seguridad</p><div class="figs"><button class="fig" data-full="img/q16.jpg" aria-label="Ampliar: Programa"><img src="img/q16.jpg" alt="Programa" loading="lazy"><span>Programa</span></button><button class="fig" data-full="img/q18.jpg" aria-label="Ampliar: Potencia"><img src="img/q18.jpg" alt="Potencia" loading="lazy"><span>Potencia</span></button><button class="fig" data-full="img/q19.jpg" aria-label="Ampliar: Mando con PLC"><img src="img/q19.jpg" alt="Mando con PLC" loading="lazy"><span>Mando con PLC</span></button></div></article><article class="card"><h3>Tostadora industrial de café</h3><p>Motor que alterna el sentido de giro con pausas y repite un número fijo de ciclos.</p><p class="tags">Temporizadores · Contador</p><div class="figs"><button class="fig" data-full="img/q1.jpg" aria-label="Ampliar: Programa y contador"><img src="img/q1.jpg" alt="Programa y contador" loading="lazy"><span>Programa y contador</span></button><button class="fig" data-full="img/q3.jpg" aria-label="Ampliar: Potencia"><img src="img/q3.jpg" alt="Potencia" loading="lazy"><span>Potencia</span></button><button class="fig" data-full="img/q4.jpg" aria-label="Ampliar: Mando con PLC"><img src="img/q4.jpg" alt="Mando con PLC" loading="lazy"><span>Mando con PLC</span></button></div></article><article class="card"><h3>Fuente con bombas en cascada</h3><p>Cuatro motores que se relevan: al arrancar uno se para el anterior, en secuencia continua.</p><p class="tags">Temporizadores TON</p><div class="figs"><button class="fig" data-full="img/q11.jpg" aria-label="Ampliar: Programa"><img src="img/q11.jpg" alt="Programa" loading="lazy"><span>Programa</span></button><button class="fig" data-full="img/q13.jpg" aria-label="Ampliar: Potencia"><img src="img/q13.jpg" alt="Potencia" loading="lazy"><span>Potencia</span></button><button class="fig" data-full="img/q14.jpg" aria-label="Ampliar: Mando con PLC"><img src="img/q14.jpg" alt="Mando con PLC" loading="lazy"><span>Mando con PLC</span></button></div></article><article class="card"><h3>Fuente con bombas en escalera</h3><p>Cuatro motores que se van sumando uno tras otro, con protección térmica individual.</p><p class="tags">Temporizadores · Set y reset</p><div class="figs"><button class="fig" data-full="img/q6.jpg" aria-label="Ampliar: Programa"><img src="img/q6.jpg" alt="Programa" loading="lazy"><span>Programa</span></button><button class="fig" data-full="img/q8.jpg" aria-label="Ampliar: Potencia"><img src="img/q8.jpg" alt="Potencia" loading="lazy"><span>Potencia</span></button><button class="fig" data-full="img/q9.jpg" aria-label="Ampliar: Mando con PLC"><img src="img/q9.jpg" alt="Mando con PLC" loading="lazy"><span>Mando con PLC</span></button></div></article><article class="card"><h3>Tratamiento de piezas en cinta</h3><p>Tres detectores activan tres rociadores y la cinta se para al terminar el proceso.</p><p class="tags">Sensores · Flancos · Temporizadores</p><div class="figs"><button class="fig" data-full="img/q20.jpg" aria-label="Ampliar: Proceso"><img src="img/q20.jpg" alt="Proceso" loading="lazy"><span>Proceso</span></button><button class="fig" data-full="img/q22.jpg" aria-label="Ampliar: Programa"><img src="img/q22.jpg" alt="Programa" loading="lazy"><span>Programa</span></button><button class="fig" data-full="img/q25.jpg" aria-label="Ampliar: Mando con PLC"><img src="img/q25.jpg" alt="Mando con PLC" loading="lazy"><span>Mando con PLC</span></button></div></article><article class="card"><h3>Cinta con sensor y actuadores neumáticos</h3><p>Flancos de subida y bajada de un sensor capacitivo disparan dos acciones independientes.</p><p class="tags">GRAFCET · Neumática · TOF</p><div class="figs"><button class="fig" data-full="img/cinta.jpg" aria-label="Ampliar: Programa"><img src="img/cinta.jpg" alt="Programa" loading="lazy"><span>Programa</span></button><button class="fig" data-full="img/grafcet.jpg" aria-label="Ampliar: Neumática y GRAFCET"><img src="img/grafcet.jpg" alt="Neumática y GRAFCET" loading="lazy"><span>Neumática y GRAFCET</span></button></div></article><article class="card"><h3>Arranque estrella-triángulo con PLC</h3><p>Sierra de banda para cortar troncos: línea, estrella y paso temporizado a triángulo.</p><p class="tags">S7-1200 · TON</p><div class="figs"><button class="fig" data-full="img/et1.jpg" aria-label="Ampliar: Programa"><img src="img/et1.jpg" alt="Programa" loading="lazy"><span>Programa</span></button><button class="fig" data-full="img/et2.jpg" aria-label="Ampliar: Mando con PLC"><img src="img/et2.jpg" alt="Mando con PLC" loading="lazy"><span>Mando con PLC</span></button></div></article><article class="card"><h3>Puente grúa</h3><p>Traslado a derecha e izquierda solo mientras se mantiene el pulsador, con finales de carrera y emergencia.</p><p class="tags">Enclavamientos · Marcas</p><div class="figs"><button class="fig" data-full="img/pg1.jpg" aria-label="Ampliar: Programa"><img src="img/pg1.jpg" alt="Programa" loading="lazy"><span>Programa</span></button><button class="fig" data-full="img/pg2.jpg" aria-label="Ampliar: Mando con PLC"><img src="img/pg2.jpg" alt="Mando con PLC" loading="lazy"><span>Mando con PLC</span></button><button class="fig" data-full="img/pg3.jpg" aria-label="Ampliar: Potencia"><img src="img/pg3.jpg" alt="Potencia" loading="lazy"><span>Potencia</span></button></div></article><article class="card"><h3>Cinta de escombros reversible</h3><p>Inversión de giro con paso obligatorio por paro y señalización de fallo térmico.</p><p class="tags">Enclavamientos · KOP</p><div class="figs"><button class="fig" data-full="img/ce1.jpg" aria-label="Ampliar: Programa"><img src="img/ce1.jpg" alt="Programa" loading="lazy"><span>Programa</span></button><button class="fig" data-full="img/ce2.jpg" aria-label="Ampliar: Potencia"><img src="img/ce2.jpg" alt="Potencia" loading="lazy"><span>Potencia</span></button></div></article><article class="card"><h3>Mezcladora: marcha continua e impulsos</h3><p>Dos modos de trabajo para ciclos de mezcla largos o cortos.</p><p class="tags">Marcas · Set y reset</p><div class="figs"><button class="fig" data-full="img/mz1.jpg" aria-label="Ampliar: Programa"><img src="img/mz1.jpg" alt="Programa" loading="lazy"><span>Programa</span></button><button class="fig" data-full="img/mz2.jpg" aria-label="Ampliar: Esquemas"><img src="img/mz2.jpg" alt="Esquemas" loading="lazy"><span>Esquemas</span></button></div></article><article class="card"><h3>Marcha y paro desde tres puntos</h3><p>Un motor gobernado desde tres botoneras distintas.</p><p class="tags">Lógica serie y paralelo</p><div class="figs"><button class="fig" data-full="img/tp1.jpg" aria-label="Ampliar: Programa"><img src="img/tp1.jpg" alt="Programa" loading="lazy"><span>Programa</span></button><button class="fig" data-full="img/tp2.jpg" aria-label="Ampliar: Esquemas"><img src="img/tp2.jpg" alt="Esquemas" loading="lazy"><span>Esquemas</span></button></div></article><article class="card"><h3>Arranque directo con protección</h3><p>Marcha, paro y disparo del relé térmico señalizado, con potencia cableada y mando por PLC.</p><p class="tags">Fundamentos</p><div class="figs"><button class="fig" data-full="img/ad1.jpg" aria-label="Ampliar: Programa"><img src="img/ad1.jpg" alt="Programa" loading="lazy"><span>Programa</span></button><button class="fig" data-full="img/ad2.jpg" aria-label="Ampliar: Mando con PLC"><img src="img/ad2.jpg" alt="Mando con PLC" loading="lazy"><span>Mando con PLC</span></button></div></article></div>
+
+<h2 id="contacto">Contacto</h2>
+<p>Correo: <strong>marbarenc@gmail.com</strong><button class="copy" data-c="marbarenc@gmail.com">Copiar</button></p>
+<p>Teléfono: <strong>640 52 46 46</strong><button class="copy" data-c="640524646">Copiar</button></p>
+</div>
+<dialog id="z"><img alt=""></dialog>
+<script>
+const z=document.getElementById('z');
+document.addEventListener('click',e=>{const f=e.target.closest('.fig');if(f){const i=z.querySelector('img');i.src=f.dataset.full;i.alt=f.textContent;z.showModal()}
+const c=e.target.closest('.copy');if(c)navigator.clipboard.writeText(c.dataset.c).then(()=>c.textContent='Copiado').catch(()=>c.textContent='Selecciona y copia')});
+z.addEventListener('click',()=>z.close());
+</script>
+</body></html>
